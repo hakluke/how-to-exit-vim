@@ -537,6 +537,14 @@ $ source ~/.bashrc
 
 Note: does not exit a running instance of Vim, but resolves future issues.
 
+## The Old Switcheroo
+
+Credit: @bicb4
+
+```bash
+$ alias vim=nano
+```
+
 ## The Matryoshka way
 
 Credit: @ccw630
@@ -580,6 +588,14 @@ echo "set modeline" >> .vimrc
 Credit: @cobaltblu27
 
 *Yeah exiting vim is really frustrating sometimes. You should definitely try using Neovim. It's fast, has terminal emulator, and also supports plugin that will help you exit vim.*
+
+## The Lmgtfy way
+
+Credit: @zieba88 (for the idea), @x3rAx
+
+```vim
+:!xdg-open https://lmgtfy.com/?q=how+to+exit+vim
+```
 
 ## The "I'm in a Hurry, Just Tell Me!": ChatGPT Overexplains way
 
@@ -715,6 +731,13 @@ _**Pull the plug out**_
 Use VIMKiller! The most practical physical solution to all your VIM troubles. It only costs 500,000 USD!
 
 [VIMKiller git](https://github.com/caseykneale/VIMKiller)
+
+## The hardware technician's way
+
+Credit: @KlaymenDK
+
+1. Flip the power switch.
+2. Realize you need another cup of coffee.
 
 ## The reboot way
 
