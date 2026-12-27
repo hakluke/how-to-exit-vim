@@ -34,6 +34,20 @@ Credit: @kpumuk
 :!grep -P "PPid:\t(\d+)" /proc/$$/status | cut -f2 | xargs kill -9
 ```
 
+## The `xdotool` way
+
+Credit: @x3rAx
+
+Why type complex commands yourself when `xdotool` can **do the hard work for you**?<sup>*</sup>
+
+```bash
+:!(xdotool type ":e /tmp/exit.vim"; xdotool key KP_Enter; xdotool type "ggiquitall\!"; xdotool key KP_Enter; xdotool key Escape; xdotool type ":w"; xdotool key KP_Enter; xdotool type ":source /tmp/exit.vim"; xdotool key KP_Enter)&
+```
+
+**¯\\\_(ツ)\_/¯**
+
+<sup>*</sup> Needs `xdotool` to be installed
+
 ## The first contact way
 Credit: @caseyjohnellis
 ![Jeffrey Way](assets/first-contact-way.png)
@@ -370,6 +384,13 @@ Run vim inside Termux and run this when you want to exit:
 :!su -c killall zygote
 ```
 
+## The 'I use Arch btw' way
+Credit: @lukaszlach
+
+```bash
+docker run --rm --pid host archlinux pkill vim
+```
+
 ## The JavaScript way
 
 ```js
@@ -470,6 +491,13 @@ Note that ```Ctrl+B``` is the default prefix. For different prefixes, the comman
 ## The Mathematician's way
 
 Define yourself outside vim.
+
+## The Freshman CS student way
+
+1. Panic
+2. Lock the computer in the computer room
+3. Run.
+4. Return next day and find the computer logged out and functioning.
 
 ## The Intern way
 Credit: @johnoct
@@ -929,3 +957,12 @@ ollama run qwen3:8b
 Note: you may choose another model
 
 Provide a prompt with the question how to exit vim
+---
+
+Built by [hakluke](https://hakluke.com) (Luke Stephens), founder and CEO of [Haksec](https://haksec.io), a group of cybersecurity companies:
+
+- [HackerContent](https://hackercontent.com) — content marketing and social media for cybersecurity companies
+- [Ironbark Cyber](https://ironbarkcyber.com) — cybersecurity consultancy for penetration testing, social engineering and OSINT
+- [TRIAGERS™](https://triagers.com) — outsourced bug bounty and vulnerability disclosure (VDP) triage
+
+I write about hacking and the security industry at [hakluke.com](https://hakluke.com). None of these companies can help you exit vim.
