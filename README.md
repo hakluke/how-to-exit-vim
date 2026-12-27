@@ -508,6 +508,18 @@ Ctrl+B x y
 
 Note that ```Ctrl+B``` is the default prefix. For different prefixes, the command must be adjusted accordingly.
 
+## The GNU screen way
+
+Credit: @der-gabe
+
+Inside a `screen` session:
+
+```
+Ctrl+a k
+```
+
+… then confirm the prompt `Really kill this window [y/n]` with `y`.
+
 ## The Mandalorian way
 
 ```vim
@@ -854,6 +866,24 @@ then you would normally exit vim by stopping the associated container:
 
 ```bash
 docker stop my-vim
+```
+
+## The systemd-nspawn way
+
+Credit: @leon-plickat
+
+Create an nspawn-container with `debootstrap`, `pacstrap` or similar (make sure vim is installed in the container).
+
+Start the container running vim:
+
+```bash
+$ systemd-nspawn -D vim-container/ --user=root vim
+```
+
+To exit vim, kill the container either by pressing `^]^]^]` inside vim or from a shell on the host system:
+
+```bash
+$ machinectl kill vim-container
 ```
 
 ## The Kubernetes way
